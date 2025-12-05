@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layouts/template}"
+      lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Error</title>
+</head>
+<body>
+<div layout:fragment="content" class="container mt-5">
+    <h2 class="text-center mb-4">An error occurred</h2>
+    <p class="text-center" th:if="${message}" th:text="${message}"></p>
+    <p class="text-center" th:if="${message == null}">
+        Something went wrong while processing your request.
+    </p>
+    <div class="text-center mt-4">
+        <a th:href="@{/}" class="btn btn-primary">Go to home page</a>
+    </div>
+</div>
+</body>
+</html>
